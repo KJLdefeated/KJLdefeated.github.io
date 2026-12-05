@@ -119,6 +119,55 @@ span.highlight { background-color: var(--highlight); }
 .news .news-date { color: var(--muted); white-space: nowrap; }
 
 /* ---------------------------------------------------------------
+   Current work: two cards side by side, one column on phones
+   --------------------------------------------------------------- */
+.section-intro { margin: 0.4em 0 0; color: var(--muted); }
+
+.proj-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 0 16px 8px;
+}
+
+.proj {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 14px 16px;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  scroll-margin-top: 12px;
+}
+
+.proj-kicker {
+  margin: 0 0 0.5em;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.proj-name { margin: 0; font-size: 18px; font-weight: 700; line-height: 1.25; }
+.proj-name img { vertical-align: middle; }
+.proj-sub { margin: 0.25em 0 0; font-style: italic; color: var(--muted); }
+.proj-desc { margin: 0.7em 0 0; }
+.proj-points { margin: 0.6em 0 0; padding-left: 1.2em; }
+.proj-points li { margin-bottom: 0.25em; }
+
+.proj-latest {
+  margin: 0.9em 0 0;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background-color: var(--highlight);
+}
+.proj-latest-label { font-weight: 700; }
+
+.proj-links { margin: auto 0 0; padding-top: 0.9em; }
+.proj-links .sep { color: var(--muted); }
+.proj-links a, .tagline a { white-space: nowrap; }
+
+/* ---------------------------------------------------------------
    Publication rows: 20% thumb / 80% body, 10px vertical gutter
    --------------------------------------------------------------- */
 .pub-list { display: flex; flex-direction: column; gap: 10px; }
@@ -225,6 +274,8 @@ span.highlight { background-color: var(--highlight); }
   .masthead-photo { flex: 1 1 auto; width: 60%; max-width: 220px; padding: 16px 0 4px; }
 
   .name { padding-top: 8px; font-size: 28px; }
+
+  .proj-grid { grid-template-columns: 1fr; padding: 0 8px 8px; }
 
   .pub, .misc-row { flex-direction: column; align-items: stretch; }
   .pub-thumb  { flex: 1 1 auto; max-width: 200px; width: 60%; padding: 16px 8px 0; }
